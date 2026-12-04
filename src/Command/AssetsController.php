@@ -165,8 +165,9 @@ class AssetsController extends Command
 
         $devDeps = $package['devDependencies'] ?? [];
 
-        $devDeps['typescript'] = '^5.0';
-        $devDeps['ts-node'] = '^10.0';
+        $devDeps['typescript'] = '7.1.0-beta';
+        // its peer range refuses a TypeScript prerelease: left in place, npm install fails
+        unset($devDeps['ts-node']);
         $devDeps['@types/node'] = '^22.0';
 
         if (in_array(self::BUILDER_VITE, $builders, true) === true) {
@@ -180,7 +181,7 @@ class AssetsController extends Command
             $devDeps['assets-webpack-plugin'] = '^7.0';
             $devDeps['compression-webpack-plugin'] = '^11.0';
             $devDeps['mini-css-extract-plugin'] = '^2.0';
-            $devDeps['ts-loader'] = '^9.0';
+            $devDeps['ts-loader'] = '^10.0.0-beta.2';
             $devDeps['css-loader'] = '^7.0';
             $devDeps['sass-loader'] = '^16.0';
             $devDeps['postcss-loader'] = '^8.0';
