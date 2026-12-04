@@ -47,9 +47,11 @@ Generated with the defaults:
   - `dist-clean` always replaced: chains the scripts of the chosen builders with `&&`.
 - The scripts of a builder no longer chosen stay.
 - Existing devDependencies kept; the ones below are overwritten with these versions (`vite ^5` → `^6`), then sorted by key:
-  - always: `typescript ^5.0`, `ts-node ^10.0`, `@types/node ^22.0`;
+  - always: `typescript 7.1.0-beta` (exact: a `^` range resolves to the `7.1.0-dev` nightlies), `@types/node ^22.0`;
   - Vite: `vite ^6.0`, `sass ^1.80`;
-  - Webpack: `webpack ^5.0`, `webpack-cli ^6.0`, `assets-webpack-plugin ^7.0`, `compression-webpack-plugin ^11.0`, `mini-css-extract-plugin ^2.0`, `ts-loader ^9.0`, `css-loader ^7.0`, `sass-loader ^16.0`, `postcss-loader ^8.0`, `source-map-loader ^5.0`, `sass ^1.80`.
+  - Webpack: `webpack ^5.0`, `webpack-cli ^6.0`, `assets-webpack-plugin ^7.0`, `compression-webpack-plugin ^11.0`, `mini-css-extract-plugin ^2.0`, `ts-loader ^10.0.0-beta.2`, `css-loader ^7.0`, `sass-loader ^16.0`, `postcss-loader ^8.0`, `source-map-loader ^5.0`, `sass ^1.80`.
+- `ts-node` is removed from the devDependencies: its peer range refuses a TypeScript prerelease and `npm install` fails with it; `webpack-cli` imports `webpack.config.mts` through Node's type stripping.
+- TypeScript 7: `ts-loader` 9 fails on it (the compiler API left the root of the `typescript` package); `ts-loader` 10 needs `typescript >=7.1.0-beta` and Node >= 22.12. Both move to stable ranges once TypeScript 7.1 is released.
 
 ## Vite template (`vite.config.mts` + `vite-manifest-plugin.mts`)
 
