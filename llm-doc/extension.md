@@ -30,5 +30,5 @@ A class extending `AssetBundle` and implementing `ManifestAssetBundleInterface`:
 |---|---|
 | Catalog reading (path, decoding, errors) | `ManifestAssetLoader::readCatalog()` is `private` (`ManifestAssetLoader.php:70`) |
 | Access to `innerLoader` / `aliases` from a `ManifestAssetLoader` subclass | `private readonly` (`ManifestAssetLoader.php:31-32`); to add behaviour, decorate `AssetLoaderInterface` again |
-| `init` command: builders, questions, generated content | `BUILDER_*` constants and `generate*()` / `loadTemplate()` methods all `private` (`AssetsController.php:39-40`, `105-242`); templates read from the package `resources/templates/` (`AssetsController.php:240`) |
+| `init` command: builders, questions, generated content | `BUILDER_*` constants and `generate*()` / `loadTemplate()` methods all `private` (`AssetsController.php:39-40`, `105-242`); templates read from the package `resources/templates/` (`AssetsController.php:241`) |
 | File rewrite by `init` | no option: the command always rewrites (see `scaffolding.md`) |
