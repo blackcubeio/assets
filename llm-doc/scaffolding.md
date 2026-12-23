@@ -83,6 +83,6 @@ Generated with the defaults:
 - Resolution: extensions `.ts`, `.tsx`, `.js`; modules `[sourceDir, node_modules]`.
 - Real catalog (starter, `src/Assets/App/dist-webpack/assets-catalog.json`):
   ```json
-  {"manifest":{"js":"js/manifest.c1fe72f7.js"},"app":{"css":"css/app.0a865006.css","js":"js/app.0a865006.js"},"vendors":{"js":"js/vendors.d7afa1ed.js"}}
+  {"manifest":{"js":"js/manifest.4f736261.js"},"app":{"css":"css/app.8069b36d.css","js":"js/app.8069b36d.js"},"vendors":{"js":"js/vendors.ae42764f.js"}}
   ```
   `WebpackAssetBundle` loads it as `manifest` → `vendors` → `app`.

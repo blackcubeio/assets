@@ -17,7 +17,7 @@ composer require blackcube/assets
 
 ### Aliases
 
-In `config/web/aliases.php`:
+In `config/common/aliases.php`:
 
 ```php
 return [
