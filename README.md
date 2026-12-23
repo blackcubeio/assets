@@ -14,7 +14,7 @@ composer require blackcube/assets
 
 ### Aliases
 
-In `config/web/aliases.php`, ensure these aliases are defined:
+In `config/common/aliases.php`, ensure these aliases are defined:
 ```php
 <?php
 

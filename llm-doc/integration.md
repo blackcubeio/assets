@@ -77,6 +77,7 @@ return [
 Starter layout (`src/Views/Layouts/main.php:24-32`):
 ```php
 $assetManager->register(AppAsset::class);
+$assetManager->register(FaviconAsset::class);
 $this->addCssFiles($assetManager->getCssFiles());
 $this->addCssStrings($assetManager->getCssStrings());
 $this->addJsFiles($assetManager->getJsFiles());
@@ -91,7 +92,7 @@ $this->registerJsVar('webpackBaseUrl', $bundle->baseUrl . '/');
 
 ## `customizedBundles` (`yiisoft/assets.assetManager.customizedBundles`)
 
-Following `AssetManager::loadBundle()` (`AssetManager.php:438-454`):
+Following `AssetManager::loadBundle()` (`AssetManager.php:438-457`):
 
 | Value | Effect |
 |---|---|
